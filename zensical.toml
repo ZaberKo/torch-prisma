@@ -1,5 +1,6 @@
 [project]
 site_name = "Torch Prisma"
+site_url = "https://torch-prisma.readthedocs.io/en/latest/"
 site_description = "Measure PyTorch inference latency, MACs, FLOPs, and parameters."
 repo_url = "https://github.com/ZaberKo/torch-prisma"
 nav = [
@@ -11,3 +12,9 @@ nav = [
 
 [project.theme]
 features = ["content.code.copy"]
+
+[project.plugins.llmstxt]
+full_output = "llms-full.txt"
+
+[project.plugins.llmstxt.sections]
+Documentation = ["index.md", "measurement.md", "benchmarks.md", "ascend.md"]

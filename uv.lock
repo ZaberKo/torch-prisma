@@ -1284,7 +1284,7 @@ dev = [
     { name = "pytest", specifier = ">=8" },
     { name = "ruff" },
 ]
-docs = [{ name = "zensical", marker = "python_full_version >= '3.11'" }]
+docs = [{ name = "zensical", marker = "python_full_version >= '3.11'", specifier = ">=0.0.67" }]
 
 [[package]]
 name = "triton"
