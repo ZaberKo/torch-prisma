@@ -6,7 +6,12 @@
 [![Documentation](https://readthedocs.org/projects/torch-prisma/badge/?version=latest)](https://torch-prisma.readthedocs.io/)
 [![License](https://img.shields.io/pypi/l/torch-prisma)](LICENSE)
 
-Measure PyTorch inference latency, parameters, MACs, and FLOPs on CPUs and accelerators.
+Torch Prisma is a modern PyTorch library for measuring model complexity and inference latency. It is a modern replacement for tools such as [ptflops](https://github.com/sovrasov/flops-counter.pytorch), bringing operation counting and latency benchmarking together.
+
+- **ATen-based complexity analysis:** Count MACs and FLOPs from operations executed by a forward pass, using PyTorch's native FLOP counter with additional formulas. Report parameters and operations with incomplete coverage.
+- **Inference latency:** Benchmark eager or `torch.compile` execution, with individual samples and summary statistics.
+- **Accelerator support:** Measure on CPUs and accelerators, including Huawei Ascend with TorchAir or Triton Inductor.
+- **Flexible inputs:** Measure prepared modules or callables using positional and keyword inputs.
 
 ## Installation
 
